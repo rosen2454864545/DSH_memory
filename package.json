@@ -1,0 +1,46 @@
+{
+  "name": "dsh-memory",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "跨对话记忆插件：把过去对话的目录作为独立上下文注入；关键词触发时自动翻出命中条目、一跳关联和原话节选；带设置页（自动/手动入库、星图、CWD 白名单、条目浏览），数据以 INDEX.md 为唯一来源。",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory"
+  ],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "recall.py",
+    "install.sh",
+    "INSTALL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

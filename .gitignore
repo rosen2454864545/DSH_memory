@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# 本地记忆数据与设置（不应进入仓库）
+.cache/
+memory/
+dsh-memory-settings.json
+dsh-memory-state.json
